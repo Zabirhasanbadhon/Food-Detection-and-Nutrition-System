@@ -4,7 +4,7 @@
 
 **Turn food images and videos into instant nutrition insights!**
 
-An AI-powered food recognition system built with **YOLOv8 and Flask**. Upload a food image or video to detect dishes and explore their nutritional information, including calories, macronutrients, vitamins, minerals, and more.
+A food recognition system built with **YOLOv8 and Flask**. Upload a food image or video to detect dishes and explore their nutritional information, including calories, macronutrients, vitamins, minerals, and more.
 
 ![Python](https://img.shields.io/badge/Python-3.9+-blue?logo=python)
 ![Flask](https://img.shields.io/badge/Flask-3.0+-black?logo=flask)
