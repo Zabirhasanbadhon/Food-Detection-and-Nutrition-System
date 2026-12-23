@@ -1,6 +1,6 @@
 </div align="center">
 
-# 🥗 ZaBir — Food Detection & Nutrition System
+# 🥗 Food Detection & Nutrition System
 
 **Turn food images and videos into instant nutrition insights!**
 
