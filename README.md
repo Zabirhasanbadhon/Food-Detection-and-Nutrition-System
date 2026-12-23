@@ -1,16 +1,15 @@
-</div align="center">
+<div align="center">
 
 # 🥗 Food Detection & Nutrition System
 
 **Turn food images and videos into instant nutrition insights!**
 
-Food Detection & Nutrition System is an AI-powered food recognition system built with **YOLOv8 and Flask**. Upload a food image or video to detect dishes and explore their calories, macronutrients, vitamins, minerals, and more.
+An AI-powered food recognition system built with **YOLOv8 and Flask**. Upload a food image or video to detect dishes and explore their nutritional information, including calories, macronutrients, vitamins, minerals, and more.
 
 ![Python](https://img.shields.io/badge/Python-3.9+-blue?logo=python)
 ![Flask](https://img.shields.io/badge/Flask-3.0+-black?logo=flask)
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-Ultralytics-orange)
 ![License](https://img.shields.io/badge/License-MIT-green)
-
 
 </div>
 
